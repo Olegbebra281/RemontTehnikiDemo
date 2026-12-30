@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Визитка</title>
+<meta name="description" content="">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+
+  <section class="top">
+    <img class="avatar" id="avatar" alt="" width="84" height="84">
+    <div>
+      <h1 id="name"></h1>
+      <p class="job" id="job"></p>
+      <p class="city" id="city"></p>
+    </div>
+  </section>
+
+  <p class="lead" id="lead"></p>
+
+  <div class="cta">
+    <a class="btn primary" href="#form">Оставить заявку</a>
+    <a class="btn ghost" id="phoneBtn" href="#"></a>
+  </div>
+
+  <ul class="trust" id="trust"></ul>
+
+  <section class="block" id="servicesBlock">
+    <h2>Услуги и цены</h2>
+    <ul class="price" id="services"></ul>
+    <p class="hint" id="priceNote"></p>
+  </section>
+
+  <section class="block" id="symptomsBlock">
+    <h2>Что случилось?</h2>
+    <p class="hint" id="symptomsNote">Выберите симптом, покажу примерную цену.</p>
+    <div class="chips" id="symptoms"></div>
+    <div class="symptom" id="symptomResult"></div>
+  </section>
+
+  <section class="block" id="photosBlock">
+    <h2>Мои работы</h2>
+    <div class="gallery" id="photos"></div>
+  </section>
+
+  <section class="block" id="reviewsBlock">
+    <h2>Отзывы</h2>
+    <div class="reviews" id="reviews"></div>
+  </section>
+
+  <section class="block" id="stepsBlock">
+    <h2>Как это работает</h2>
+    <ol class="steps" id="steps"></ol>
+  </section>
+
+  <section class="block" id="faqBlock">
+    <h2>Частые вопросы</h2>
+    <div class="faq" id="faq"></div>
+  </section>
+
+  <section class="block formBlock" id="form">
+    <h2 id="formTitle"></h2>
+    <p class="hint" id="formNote"></p>
+    <form id="leadForm" novalidate>
+      <label>Как вас зовут
+        <input name="name" type="text" autocomplete="name" maxlength="60" required>
+      </label>
+      <label>Телефон
+        <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" maxlength="18" required>
+      </label>
+      <label id="serviceLabel">Что нужно сделать
+        <select name="service" id="serviceSelect"></select>
+      </label>
+      <label>Комментарий
+        <textarea name="comment" rows="3" maxlength="500" placeholder="Адрес, сроки, детали"></textarea>
+      </label>
+      <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn primary wide" type="submit" id="submitBtn">Отправить</button>
+      <p class="err" id="formError" role="alert"></p>
+      <p class="ok" id="formOk" role="status"></p>
+    </form>
+  </section>
+
+  <footer class="foot">
+    <p class="hint" id="hours"></p>
+    <div class="footContacts" id="contacts"></div>
+    <p class="hint" id="footerNote"></p>
+  </footer>
+
+</main>
+
+<div class="bar">
+  <a class="btn ghost" id="barPhone" href="#"></a>
+  <a class="btn primary" href="#form">Заявка</a>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
